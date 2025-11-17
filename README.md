@@ -44,21 +44,4 @@ Dentro dos *Aspects*, a **Reflection** é usada para:
 
 ---
 
-## ⚙️ Estrutura do Código
 
-### 1. Anotações (Marcadores)
-
-Estas são as anotações customizadas.
-
-#### `src/main/java/br/com/flimnk/spring_annotations/annotation/Log.java`
-
-```java
-import java.lang.annotation.ElementType;
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
-import java.lang.annotation.Target;
-
-@Retention(RetentionPolicy.RUNTIME)
-@Target(ElementType.METHOD)
-public @interface Log {
-}
